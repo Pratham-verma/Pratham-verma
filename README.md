@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">👋 This is Pratham Verma</h1> 
-<h3 align="center">Cyber Security Analyst | Penetration Tester | Web Security | Android Security</h3><br></br>
+<h3 align="center">Cyber Security Analyst | Penetration Tester | Application Security (Web, Mobile, API) </h3><br></br>
 <img align = "right" alt ="hacker" width="300" src="https://raw.githubusercontent.com/gist/patevs/b007a0e98fb216438d4cbf559fac4166/raw/88f20c9d749d756be63f22b09f3c4ac570bc5101/programming.gif">
 </a>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=pratham-verma&label=Profile%20views&color=0e75b6&style=flat" alt="pratham-verma" /> </p>
